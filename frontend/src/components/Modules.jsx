@@ -10,7 +10,7 @@ import { modulesData } from '../mock';
 
 const iconMap = {
   UserPlus, BookOpen, FileText, PenTool, Calendar, GraduationCap,
-  CheckCircle, CreditCard, Users, IdCard, UserCheck, Bus,
+  CheckCircle, CreditCard, Users, BadgeCheck, UserCheck, Bus,
   Smartphone, Bell, TrendingUp
 };
 
