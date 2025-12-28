@@ -3,7 +3,7 @@ import { Card, CardContent } from './ui/card';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from './ui/tabs';
 import { 
   UserPlus, BookOpen, FileText, PenTool, Calendar, GraduationCap,
-  CheckCircle, CreditCard, Users, IdCard, UserCheck, Bus,
+  CheckCircle, CreditCard, Users, BadgeCheck, UserCheck, Bus,
   Smartphone, Bell, TrendingUp
 } from 'lucide-react';
 import { modulesData } from '../mock';
