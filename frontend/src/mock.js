@@ -98,7 +98,7 @@ export const modulesData = {
           description: "Teacher and staff information, payroll, and performance"
         },
         {
-          icon: "IdCard",
+          icon: "BadgeCheck",
           title: "ID Card Generation",
           description: "Automated ID card creation for students and staff"
         },
